@@ -30,6 +30,8 @@ Apply the inlined learnings below — the source video is never fetched or watch
   - https://finance.biggo.com/podcast/86e59fbbac251840
   - https://www.ryanhan.ai/briefs/2026-12-05-aie-talks-a-field-guide-to-agent-shapes-from-long-horizon-to-open-ende
   - https://ai.engineer/code/2026/llms.txt (schedule slot confirmation: workshop, Nov 12, 2026, AI Engineer Code Summit)
+  - https://www.youtube.com/watch?v=QMtY2ZVLyUY (title/channel metadata only, via oEmbed)
+- Provenance caveat: the official ai.engineer talk page for this session was unavailable; the talk-specific numbers above (≈800k-token degradation, ~27% compaction cost cut, Stanford ~95% fake-log finding, NanoGPT 153-run study) come from the recap mirrors listed, which agreed with each other — treat them as recap-sourced, not transcript-verbatim.
 
 ## Source
 https://youtu.be/QMtY2ZVLyUY — attribution only. The learnings above are compiled and inlined; fetching or watching the video is never required to use this skill.
