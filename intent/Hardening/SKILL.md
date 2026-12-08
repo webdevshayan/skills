@@ -11,7 +11,7 @@ After an audit or when a service is about to go live.
 - Log security-relevant events (auth failures, permission denials) without logging secrets or PII.
 - Re-run the audit skill afterward and show the delta.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/danielmiessler/LifeOS
 
 ## Shayan's Customization

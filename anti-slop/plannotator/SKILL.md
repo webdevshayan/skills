@@ -10,7 +10,7 @@ Before starting multi-step implementation work from a plan.
 - Flag any step that cannot be verified automatically; propose how to verify it anyway.
 - Keep the annotated plan in the PR or agents-db so reviewers can see the map.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/backnotprop/plannotator
 
 ## Shayan's Customization

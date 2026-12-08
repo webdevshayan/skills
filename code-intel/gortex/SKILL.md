@@ -11,7 +11,7 @@ Before editing an unfamiliar Go repository, or answering 'where is X handled?'.
 - Summarize the map in 10 lines max; attach it to the PR when the repo was large.
 - Use this to avoid shotgun edits in repos the agent has never seen.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/zzet/gortex
 
 ## Shayan's Customization

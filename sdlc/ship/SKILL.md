@@ -10,7 +10,7 @@ Final phase: releasing and confirming.
 - Write the retro within one shift of shipping.
 - GATE: live evidence (screenshot/log/metric) posted in agents-db/feed.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://skills.addy.ie/skills/
 
 ## Shayan's Customization

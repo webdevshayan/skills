@@ -9,7 +9,7 @@ Third phase: system and interface design.
 - State the failure modes and the invariant list.
 - GATE: design note exists and every invariant has a planned enforcement point.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://skills.addy.ie/skills/
 
 ## Shayan's Customization

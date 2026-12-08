@@ -10,7 +10,7 @@ When Shayan says 'full send' or when a scoped, low-risk task must ship today.
 - Non-negotiables still apply: secrets check script runs, no skipped tests, evidence in the PR.
 - If you hit a blocker you cannot resolve in 30 minutes, stop and escalate — full send is not full reckless.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/t3dotgg/tstack
 
 ## Shayan's Customization

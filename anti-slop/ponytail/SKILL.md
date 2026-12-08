@@ -11,7 +11,7 @@ When editing or producing prose: READMEs, PR descriptions, feed posts, docs.
 - Keep every sentence earning its place — if cutting it loses nothing, cut it.
 - Read the result aloud (mentally); if it sounds like a press release, rewrite.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/DietrichGebert/ponytail
 
 ## Shayan's Customization

@@ -11,7 +11,7 @@ Before shipping any UI change, and when asked to review an interface.
 - Test at 360px, 768px, 1440px. Nothing may overflow or clip at any of them.
 - Report findings with screenshots, ranked by user impact.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/jakubkrehel/skills
 
 ## Shayan's Customization

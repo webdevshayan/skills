@@ -11,7 +11,7 @@ When a well-defined task must be driven to completion autonomously.
 - If a step fails twice, stop looping, document the blocker, and escalate.
 - End with a full report: what was done, evidence per step, known gaps.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/t3dotgg/tstack
 
 ## Shayan's Customization

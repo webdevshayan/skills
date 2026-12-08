@@ -11,7 +11,7 @@ When building or refactoring any interface.
 - Group related things near each other; separate unrelated things clearly (proximity).
 - Every interactive element looks interactive: affordance first.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/jakubkrehel/skills
 
 ## Shayan's Customization

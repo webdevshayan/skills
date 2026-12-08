@@ -11,7 +11,7 @@ For every UI PR — this is a gate, not a nice-to-have.
 - Contrast per WCAG AA; test with a contrast checker, not by eye.
 - Test with a screen reader on the critical path at least once per feature.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/jakubkrehel/skills
 
 ## Shayan's Customization
