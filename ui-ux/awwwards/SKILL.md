@@ -11,7 +11,7 @@ When Shayan asks for award-grade visual polish on a page or hero.
 - Custom touches beat template defaults: distinct cursor states, scroll-driven reveals used sparingly.
 - Polish still ships accessible and fast — awards do not excuse LCP > 2.5s.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/SandroHub013/awwwards-skill
 
 ## Shayan's Customization

@@ -10,7 +10,7 @@ When handed a spec, ticket, or issue to implement.
 - Classify each item: must-answer-before-code, can-answer-later, or assumption-with-risk.
 - Attach the resolved questions list to the PR so reviewers see the reasoning.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/cursor/plugins/pstack
 
 ## Shayan's Customization

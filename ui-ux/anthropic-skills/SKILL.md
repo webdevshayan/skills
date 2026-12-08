@@ -10,7 +10,7 @@ When a task matches a skill domain published in Anthropic's official skills cata
 - Note in the PR which Anthropic skill informed the approach.
 - If adopted permanently, vendor the relevant SKILL.md into this repo with attribution.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/anthropics/skills
 
 ## Shayan's Customization

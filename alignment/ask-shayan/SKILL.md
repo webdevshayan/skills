@@ -11,7 +11,7 @@ When a decision affects product direction, cost, security posture, or scope larg
 - Log the final decision in agents-db/state or the feature's PR description.
 - Renamed from ask-matt per Shayan: the buck stops with Shayan, in chat, only.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/mattpocock/skills
 
 ## Shayan's Customization

@@ -11,7 +11,7 @@ When an interface needs icons.
 - Sizes come from the spacing scale; icons align optically to text cap-height.
 - Prefer fewer icons: text usually communicates better than a guessable glyph.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://pikaicons.com/
 
 ## Shayan's Customization

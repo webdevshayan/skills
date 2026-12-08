@@ -11,7 +11,7 @@ When building for the modern web platform or reviewing older patterns.
 - Follow current Chrome web guidance for performance (INP, LCP, CLS budgets).
 - Check the source repo for up-to-date patterns; the web moves, the checklist ages.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/googlechrome/modern-web-guidance
 
 ## Shayan's Customization

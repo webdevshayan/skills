@@ -11,7 +11,7 @@ When asked to take over an existing branch, PR, or half-finished agent thread.
 - Note anything you disagree with in the PR, with reasons — do not silently revert.
 - Announce the takeover in agents-db/state so two agents never drive the same branch.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/t3dotgg/tstack
 
 ## Shayan's Customization

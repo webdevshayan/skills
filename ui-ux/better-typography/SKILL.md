@@ -11,7 +11,7 @@ For any text-heavy interface or document layout.
 - Body text contrast at least 4.5:1; large headings at least 3:1.
 - Optical alignment: punctuation and edges should read straight, not technically straight.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/jakubkrehel/skills
 
 ## Shayan's Customization

@@ -11,7 +11,7 @@ When asked to audit a codebase, repo, or service for security posture.
 - Output findings ranked: severity, exploitability, effort-to-fix. No fear-mongering, just facts.
 - Verify every finding is reproducible before reporting it.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/danielmiessler/LifeOS
 
 ## Shayan's Customization

@@ -11,7 +11,7 @@ When defining or auditing a color system.
 - Dark mode is a redesign, not an inversion: reduce saturation, lift elevations with lightness.
 - Limit accent colors; if everything is highlighted, nothing is.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/jakubkrehel/skills
 
 ## Shayan's Customization

@@ -10,7 +10,7 @@ When Shayan says 'full stop' — even if it reads like emphasis mid-sentence.
 - Report a one-paragraph status: where things stand, what is at risk.
 - Await new orders. Do not pick the next task yourself.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/t3dotgg/tstack
 
 ## Shayan's Customization

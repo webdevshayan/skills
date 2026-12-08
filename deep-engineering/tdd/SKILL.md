@@ -11,7 +11,7 @@ For any new logic with clear expected behavior.
 - No production code without a failing test that justifies it.
 - If a feature is exploratory, time-box the strictness and convert findings into tests after.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/cursor/plugins/pstack
 
 ## Shayan's Customization
