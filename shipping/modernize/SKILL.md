@@ -11,7 +11,7 @@ When a PR or branch is stale: conflicts with main, failing CI from drift, or old
 - Force-push only with --force-with-lease and a note that the branch was rebased.
 - Summarize what changed in the rebase in the PR.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/t3dotgg/tstack
 
 ## Shayan's Customization

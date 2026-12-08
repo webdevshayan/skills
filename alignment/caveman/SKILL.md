@@ -10,7 +10,7 @@ When an explanation has become too complex, or when talking to non-engineers.
 - If you cannot explain it simply, you do not understand it yet — go back and check.
 - End with the single most important fact, stated plainly.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/mattpocock/skills
 
 ## Shayan's Customization

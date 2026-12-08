@@ -11,7 +11,7 @@ For all production code, before any PR.
 - No magic numbers or strings — name them or make them config.
 - Every function has one obvious job; if you need 'and' to describe it, split it.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/pbakaus/impeccable
 
 ## Shayan's Customization

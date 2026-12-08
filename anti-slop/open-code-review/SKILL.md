@@ -11,7 +11,7 @@ When performing or receiving a structured code review.
 - Review the diff in context: read surrounding code, not just the changed lines.
 - End with severity-tagged findings and a clear verdict.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/alibaba/open-code-review
 
 ## Shayan's Customization

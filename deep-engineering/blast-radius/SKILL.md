@@ -11,7 +11,7 @@ Before any risky change: schema migrations, dep bumps, API changes, deletes.
 - Stage the rollout: behind a flag, by percentage, or to one environment first.
 - Never run a migration without a tested down-path or a backup.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/cursor/plugins/pstack
 
 ## Shayan's Customization

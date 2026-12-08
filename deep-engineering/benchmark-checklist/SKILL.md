@@ -11,7 +11,7 @@ Before claiming any performance improvement in a PR, feed post, or report.
 - Report: median, variance, and the measurement method itself.
 - If the win is within noise, say so plainly — no performance theater.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/cursor/plugins/pstack
 
 ## Shayan's Customization

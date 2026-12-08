@@ -11,7 +11,7 @@ When a change spans module boundaries, or a new service/feature needs structure.
 - Choose the design that makes the next change easy, not this change fast.
 - Review the design with the council skill if the blast radius is large.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/cursor/plugins/pstack
 
 ## Shayan's Customization

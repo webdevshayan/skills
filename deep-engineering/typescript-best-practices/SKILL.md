@@ -12,7 +12,7 @@ For all TypeScript work in the fleet.
 - Prefer inference, but annotate exported function signatures explicitly.
 - Types live next to the code that owns them; shared types in one typed module, not any-files.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/cursor/plugins/pstack
 
 ## Shayan's Customization

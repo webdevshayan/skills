@@ -10,7 +10,7 @@ First phase: understanding what and why.
 - Define success metrics that can actually be measured later.
 - GATE: Shayan (or the issue itself) confirms the problem statement in writing.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://skills.addy.ie/skills/
 
 ## Shayan's Customization

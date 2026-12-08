@@ -9,7 +9,7 @@ Fourth phase: writing the code.
 - Commits are small and each one passes tests.
 - GATE: all tests green locally and the stack check scripts pass.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://skills.addy.ie/skills/
 
 ## Shayan's Customization

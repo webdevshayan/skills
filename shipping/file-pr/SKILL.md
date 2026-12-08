@@ -11,7 +11,7 @@ When a change is complete and verified, or when partial work needs review early.
 - Self-review your own diff before requesting review; fix the obvious stuff first.
 - Run the pre-review scripts for your stack before opening. No exceptions.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/t3dotgg/tstack
 
 ## Shayan's Customization

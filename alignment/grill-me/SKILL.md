@@ -11,7 +11,7 @@ Before implementing any non-trivial feature, and whenever a request feels 'fuzzy
 - Restate the spec back in 3-6 bullets and get an explicit yes before writing code.
 - Record any requirement the asker could not answer as an open risk in the PR description.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/mattpocock/skills
 
 ## Shayan's Customization

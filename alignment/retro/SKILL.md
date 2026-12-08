@@ -11,7 +11,7 @@ After finishing a feature, closing an incident, or when a review cycle was longe
 - Move any repeated mistake into agents-db/memory/anti-patterns/ if it is not there yet.
 - Post a 3-line summary in agents-db/feed/<today>.md.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/mattpocock/skills
 
 ## Shayan's Customization

@@ -11,7 +11,7 @@ Before designing schemas, APIs, or state machines.
 - Write the model to a short doc and get confirmation before migrations are written.
 - Reject models where the same fact can be stored in two places without a sync rule.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/mattpocock/skills
 
 ## Shayan's Customization
