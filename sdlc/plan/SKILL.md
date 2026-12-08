@@ -10,7 +10,7 @@ Second phase: turning the problem into a buildable plan.
 - Identify the riskiest item; schedule it first, not last.
 - GATE: plan written down and reviewed by R1/R2 before implementation starts.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://skills.addy.ie/skills/
 
 ## Shayan's Customization

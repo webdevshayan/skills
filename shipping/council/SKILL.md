@@ -11,7 +11,7 @@ When facing a high-stakes design or trade-off decision with no obvious answer.
 - Output a single recommendation with the strongest counter-argument stated honestly.
 - If the council splits badly, escalate to Shayan with ask-shayan instead of deciding.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/t3dotgg/tstack
 
 ## Shayan's Customization

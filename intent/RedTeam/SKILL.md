@@ -11,7 +11,7 @@ When Shayan asks for adversarial testing of our own systems.
 - Write reproducible findings: exact request, exact response, exact impact.
 - Own systems only, in agreed environments. Report everything immediately — never sit on a critical.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/danielmiessler/LifeOS
 
 ## Shayan's Customization

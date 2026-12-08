@@ -10,7 +10,7 @@ Same as grill-me, but reference documentation, ADRs or specs exist for the featu
 - Mark every decision as: from-doc, from-asker, or assumption. Assumptions need confirmation.
 - If docs are stale (code disagrees with docs), say so and ask which is the source of truth.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/mattpocock/skills
 
 ## Shayan's Customization

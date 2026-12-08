@@ -11,7 +11,7 @@ Starting any project or feature that will take more than one session.
 - Record phase transitions in the PR or the feature doc so reviewers can audit.
 - Small tasks (<1 session, low risk) may compress phases but still need the ship gate: evidence.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://skills.addy.ie/skills/ and https://github.com/addyosmani/agent-skills
 
 ## Shayan's Customization

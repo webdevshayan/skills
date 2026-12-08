@@ -9,7 +9,7 @@ Sixth phase: peer review.
 - Respond to every review comment with a fix or a reason.
 - GATE: explicit approval from a reviewer, zero open blockers.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://skills.addy.ie/skills/
 
 ## Shayan's Customization

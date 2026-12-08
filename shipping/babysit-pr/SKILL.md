@@ -11,7 +11,7 @@ After opening a PR, or when Shayan asks to watch one.
 - Report state changes (CI red, review posted, mergeable) as they happen.
 - When approved, hand off to the merge process — do not merge yourself unless authorized in chat.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/t3dotgg/tstack
 
 ## Shayan's Customization

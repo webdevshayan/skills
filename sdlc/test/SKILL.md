@@ -9,7 +9,7 @@ Fifth phase: proving the implementation.
 - Run resilience/tough-moments against anything user-facing or performance-sensitive.
 - GATE: evidence attached — real output, not claims. Screenshots for UI, numbers for perf.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://skills.addy.ie/skills/
 
 ## Shayan's Customization

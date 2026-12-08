@@ -11,7 +11,7 @@ When adding or reviewing animation and transitions.
 - Motion must explain spatial relationships — where things come from and go to.
 - Respect prefers-reduced-motion: reduced motion means reduced, not zero feedback.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/jakubkrehel/skills
 
 ## Shayan's Customization

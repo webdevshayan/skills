@@ -11,7 +11,7 @@ When working on critical paths: auth, money, data integrity, migrations, or anyt
 - Prefer boring, proven techniques over clever ones. Clever is a cost future-you pays.
 - Get a second pair of eyes (R1/R2) before merging — this mode always justifies review.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/cursor/plugins/pstack
 
 ## Shayan's Customization

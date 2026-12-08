@@ -11,7 +11,7 @@ When preparing demos, staging environments, or presentation-quality previews.
 - Fresh state on load: demos reset cleanly, no leftover junk from previous runs.
 - Performance counts as polish: a slow demo is a broken demo.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/benjitaylor/skills
 
 ## Shayan's Customization

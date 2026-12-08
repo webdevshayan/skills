@@ -11,7 +11,7 @@ When designing layout systems or structured visual compositions.
 - Reference the source repo for the full method; treat this file as the entry point.
 - Pair with interface-review before shipping.
 
-## Source
+## Source (attribution only — fully inlined; no external fetch required)
 https://github.com/meta/astryx
 
 ## Shayan's Customization
