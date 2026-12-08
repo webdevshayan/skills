@@ -57,7 +57,7 @@ installed is honest and complete.
 | 10 | `image-generation` | AI image generation from text via the z-ai SDK |
 | 11 | `image-search` | Web image search returning guaranteed-reachable hosted URLs |
 | 12 | `pdf` | PDF production lines: reports (ReportLab) and visual/creative pipelines |
-| 13 | `pptx` | PowerPoint creation, editing, layouts, comments, speaker notes |
+| 13 | `ppt` | PowerPoint creation, editing, layouts, comments, speaker notes |
 | 14 | `site-deploy` | Publish web projects to ZCode Sites for preview/share links |
 | 15 | `skill-creator` | Create, modify, and benchmark skills |
 | 16 | `skill-finder-cn` | Discover and install ClawHub skills |
@@ -73,6 +73,13 @@ installed is honest and complete.
   under a `references/` directory is vendored source material and is excluded from the count.
 - **Result:** 84 registry skills across 10 categories; 33 vendored reference `SKILL.md`
   copies excluded; no `SKILL.md` files found at unexpected depths.
+- **Counting convention:** registry counts top-level skills only — nested `SKILL.md`
+  guides inside skill directories (vendored sub-guides under `references/`) are not
+  counted; a naive SKILL.md file count on this tree returns 117, not 84.
+- **Naming:** platform-skill rows follow the skill's declared name, not its directory
+  name (`ppt` lives in `pptx/`) — name↔directory mismatches are documented here rather
+  than renamed, so future audits match on the declared name first.
+
 - **Correction this README makes:** the previous table claimed 58 skills across 9
   categories — the entire `addy/` category (26 skills) was missing from the table and from
   the count (58 + 26 = 84).
