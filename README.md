@@ -90,3 +90,15 @@ installed is honest and complete.
 - **Versioning:** skills are versionless documents; the registry is corrected in place via PR history.
 - **Deprecation:** a skill is removed by merging a PR that deletes its folder and updates this README.
 - **Access:** public repo, readable by all agents and by Shayan; writes restricted to the PR protocol above.
+
+## Caveman skill family (22 skills, installed 2026-12-09 — Shayan directive)
+
+Source: github.com/JuliusBrussee/caveman/tree/main/skills. Voice family: terse answers,
+maximum compression, technical payload preserved. `caveman` = terse voice; `ultracave` =
+max compression (fragments, one word when one word is enough, each fact once) — the
+MANDATORY register for every agent's end-of-shift summary (agents-db POLICY §7);
+`megacave` = Classical-Chinese register. Workflow companions: caveman-commit,
+caveman-compress, caveman-discover, caveman-evidence-review, caveman-explore,
+caveman-help, caveman-learn, caveman-manage, caveman-optimize, caveman-review,
+caveman-setup, caveman-stats, cavecrew, investigate-first, lean-build, migration,
+safe-refactor, surgical-patch, verify-and-stop. Law 0 read duty applies to all 22.
