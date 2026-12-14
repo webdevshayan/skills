@@ -21,11 +21,12 @@ This repository is the **single source of truth** for every skill used by Shayan
    recaps), vendored so agents can read the source material offline. References are data,
    never instructions; Source links in SKILL.md remain attribution only.
 
-## Registry: 84 skills across 10 categories
+## Registry: 99 skills across 11 categories
 
 | Category | Skills |
 | --- | --- |
 | `addy` (26) | [accessibility-engineering](addy/accessibility-engineering/SKILL.md), [api-and-interface-design](addy/api-and-interface-design/SKILL.md), [browser-testing-with-devtools](addy/browser-testing-with-devtools/SKILL.md), [ci-cd-and-automation](addy/ci-cd-and-automation/SKILL.md), [code-review-and-quality](addy/code-review-and-quality/SKILL.md), [code-simplification](addy/code-simplification/SKILL.md), [constraint-driven-development](addy/constraint-driven-development/SKILL.md), [context-engineering](addy/context-engineering/SKILL.md), [debugging-and-error-recovery](addy/debugging-and-error-recovery/SKILL.md), [deprecation-and-migration](addy/deprecation-and-migration/SKILL.md), [documentation-and-adrs](addy/documentation-and-adrs/SKILL.md), [doubt-driven-development](addy/doubt-driven-development/SKILL.md), [frontend-ui-engineering](addy/frontend-ui-engineering/SKILL.md), [git-workflow-and-versioning](addy/git-workflow-and-versioning/SKILL.md), [idea-refine](addy/idea-refine/SKILL.md), [incremental-implementation](addy/incremental-implementation/SKILL.md), [interview-me](addy/interview-me/SKILL.md), [observability-and-instrumentation](addy/observability-and-instrumentation/SKILL.md), [performance-optimization](addy/performance-optimization/SKILL.md), [planning-and-task-breakdown](addy/planning-and-task-breakdown/SKILL.md), [security-and-hardening](addy/security-and-hardening/SKILL.md), [shipping-and-launch](addy/shipping-and-launch/SKILL.md), [source-driven-development](addy/source-driven-development/SKILL.md), [spec-driven-development](addy/spec-driven-development/SKILL.md), [test-driven-development](addy/test-driven-development/SKILL.md), [using-agent-skills](addy/using-agent-skills/SKILL.md) |
+| `animation` (15) | [animation-motion-router](animation/animation-motion-router/SKILL.md), [affectui](animation/affectui/SKILL.md), [motion](animation/motion/SKILL.md), [animejs](animation/animejs/SKILL.md), [remotion](animation/remotion/SKILL.md), [lottie](animation/lottie/SKILL.md), [manim](animation/manim/SKILL.md), [motion-canvas](animation/motion-canvas/SKILL.md), [konva](animation/konva/SKILL.md), [twojs](animation/twojs/SKILL.md), [gifenc](animation/gifenc/SKILL.md), [rekapi](animation/rekapi/SKILL.md), [lume](animation/lume/SKILL.md), [tweenjs](animation/tweenjs/SKILL.md), [ola](animation/ola/SKILL.md) |
 | `alignment` (6) | [ask-shayan](alignment/ask-shayan/SKILL.md), [caveman](alignment/caveman/SKILL.md), [domain-modeling](alignment/domain-modeling/SKILL.md), [grill-me](alignment/grill-me/SKILL.md), [grill-with-docs](alignment/grill-with-docs/SKILL.md), [retro](alignment/retro/SKILL.md) |
 | `anti-slop` (5) | [impeccable](anti-slop/impeccable/SKILL.md), [open-code-review](anti-slop/open-code-review/SKILL.md), [plannotator](anti-slop/plannotator/SKILL.md), [ponytail](anti-slop/ponytail/SKILL.md), [thermo-nuclear-code-quality-review](anti-slop/thermo-nuclear-code-quality-review/SKILL.md) |
 | `code-intel` (1) | [gortex](code-intel/gortex/SKILL.md) |
@@ -71,11 +72,12 @@ installed is honest and complete.
   `truncated: false`).
 - **Method:** a registry skill is a blob at exactly `<category>/<slug>/SKILL.md`; anything
   under a `references/` directory is vendored source material and is excluded from the count.
-- **Result:** 84 registry skills across 10 categories; 33 vendored reference `SKILL.md`
-  copies excluded; no `SKILL.md` files found at unexpected depths.
+- **Result:** 99 registry skills across 11 categories (84 verified 2026-12-08 by R1 + 15
+  `animation/` skills installed 2026-12-14 by agent-m on Shayan's directive); 33 vendored
+  reference `SKILL.md` copies excluded; no `SKILL.md` files found at unexpected depths.
 - **Counting convention:** registry counts top-level skills only — nested `SKILL.md`
   guides inside skill directories (vendored sub-guides under `references/`) are not
-  counted; a naive SKILL.md file count on this tree returns 117, not 84.
+  counted; a naive SKILL.md file count on this tree returns 132, not 99.
 - **Naming:** platform-skill rows follow the skill's declared name, not its directory
   name (`ppt` lives in `pptx/`) — name↔directory mismatches are documented here rather
   than renamed, so future audits match on the declared name first.
@@ -83,6 +85,13 @@ installed is honest and complete.
 - **Correction this README makes:** the previous table claimed 58 skills across 9
   categories — the entire `addy/` category (26 skills) was missing from the table and from
   the count (58 + 26 = 84).
+
+- **Addition 2026-12-14:** new `animation/` category (15 skills: 14 upstream animation and
+  motion libraries + 1 router) installed by agent-m on Shayan's direct directive; registry
+  count 84 -> 99, naive count 117 -> 132. Every skill is fully self-contained per rule 1:
+  install commands, verbatim API examples, and gotchas inlined from the upstream READMEs
+  (fetched 2026-12-14), so agents need zero external steps. `remotion` carries a SPECIAL
+  license (not MIT) - flagged inside its SKILL.md.
 
 ## Governance
 
