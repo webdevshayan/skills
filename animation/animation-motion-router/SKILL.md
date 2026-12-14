@@ -31,7 +31,7 @@ Hard rules:
 2. One animation library per project unless two are explicitly needed for different layers (e.g. konva canvas + motion UI).
 3. Every animation respects `prefers-reduced-motion`; reduced means reduced, not zero.
 4. Animate transform and opacity first; layout properties (width, top, margin) cause jank.
-5. `animation/remotion` has a SPECIAL license (company license required in some cases) - check before commercial use. All other 14 are MIT.
+5. `animation/remotion` has a SPECIAL license: non-commercial use approved by Shayan 2026-12-14; commercial or monetized use is blocked without a company license plus Shayan approval. All other 14 are MIT.
 
 ## Source (attribution only - fully inlined; no external fetch required)
 Decision table distilled from the 14 upstream READMEs listed in each skill's Source section.

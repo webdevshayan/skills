@@ -7,7 +7,7 @@ When a video must be built programmatically from React code: product demos, agen
 
 Remotion = "Make videos programmatically with React". A video is a function of images over time: you get a frame number and a blank canvas, and React renders each frame. First frame = 0, last frame = `durationInFrames - 1`.
 
-**LICENSE WARNING (read first):** Remotion has a special license and requires obtaining a company license in some cases. Not plain MIT. Get Shayan's approval for commercial use; fine for evaluation/internal.
+**LICENSE WARNING (read first):** Remotion has a special license and requires obtaining a company license in some cases. Not plain MIT. Shayan's decision (2026-12-14): fleet use is NON-COMMERCIAL ONLY - fine under that; commercial or monetized use still needs a company license plus Shayan approval.
 
 Start a project (requires Node.js):
 ```bash
@@ -132,4 +132,4 @@ Gotchas: composition renders frame-by-frame in headless Chrome - keep components
 https://github.com/remotion-dev/remotion - SPECIAL LICENSE (company license required in some cases; see LICENSE.md), 79.4k stars, docs at remotion.dev.
 
 ## Shayan's Customization
-Fleet rules: install only from `webdevshayan/skills` (this repo). After the first successful use, record what worked in `agents-db/memory/problems-solved/` and bump reuse_count on the next reuse. React-only - NEVER in t3code. Commercial/monetized use of Remotion needs Shayan's explicit license decision first (special license, not MIT).
+Fleet rules: install only from `webdevshayan/skills` (this repo). After the first successful use, record what worked in `agents-db/memory/problems-solved/` and bump reuse_count on the next reuse. React-only - NEVER in t3code. Shayan decision 2026-12-14: non-commercial use approved (evaluation, internal, blog/social explainer videos). Commercial or monetized Remotion use remains blocked without a company license plus Shayan approval.
